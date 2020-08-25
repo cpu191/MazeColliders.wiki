@@ -92,13 +92,6 @@ CMD_SEN_ROT_*Angle* - Adjust the angle of the sensor. 0° is where the robot is 
 CMD_SEN_CHECK - Return the current angle of the sensor 
 
 
-
-CMD_SEN_X - Return the current X position of the robot 
-
-
-CMD_SEN_Y - Return the current Y position of the robot 
-
-
 CMD_SEN_DIST - Return the distance the robot has travelled (robot odometer) 
 
 
